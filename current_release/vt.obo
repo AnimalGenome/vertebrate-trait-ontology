@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: releases/2026-11-06
+data-version: releases/2026-12-11
 saved-by: caripark
 default-namespace: Trait.ontology
 ontology: vt
@@ -7,7 +7,7 @@ property_value: http://purl.org/dc/elements/1.1/description "The Vertebrate Trai
 property_value: http://purl.org/dc/elements/1.1/language "English" xsd:string
 property_value: http://purl.org/dc/elements/1.1/title "The Vertebrate Trait Ontology" xsd:string
 property_value: http://purl.org/dc/terms/license https://creativecommons.org/licenses/by/4.0/
-property_value: owl:versionInfo "2026-11-06" xsd:string
+property_value: owl:versionInfo "2026-12-11" xsd:string
 
 [Term]
 id: VT:0000000
@@ -12784,7 +12784,7 @@ id: VT:0004082
 name: habenula morphology trait
 def: "Any measurable or observable characteristic related to the shape, structure, color, or pattern of the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone." [MP:0004082]
 comment: Note that the habenula term originally denoted the stalk of the pineal gland, but now refers to the habenular nucleus, a neighboring group of neurons in the epithalamus
-synonym: "habenular nucleus morphology trait" RELATED []
+synonym: "habenular nucleus morphology trait" NARROW []
 is_a: VT:0000840 ! epithalamus morphology trait
 
 [Term]
@@ -34407,6 +34407,74 @@ name: gland ribonucleic acid amount
 def: "The proportion, quantity, or volume of ribonucleic acid in an organized aggregation of cells functioning as a secretory or excretory organ. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds." [CHEBI:33697, ISBN:0-683-40008-8]
 is_a: VT:0011060 ! tissue ribonucleic acid amount
 property_value: http://purl.org/dc/terms/date "2026-11-06T21:19:57Z" xsd:dateTime
+property_value: http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-2346-5201
+
+[Term]
+id: VT:0011394
+name: infralimbic area ribonucleic acid amount
+def: "The proportion, quantity, or volume of ribonucleic acid in the infralimbic area, a region in the medial prefrontal cortex that is ventral to the prelimbic area and is important in suppression of conditioned reward and fear behaviour. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds." [CHEBI:33697, RGD:cur, UBERON:8440033]
+synonym: "infralimbic area RNA amount" EXACT []
+synonym: "infralimbic cortex ribonucleic acid amount" EXACT []
+synonym: "infralimbic cortex RNA amount" EXACT []
+xref: CMO:0004025
+is_a: VT:0011269 ! prefrontal cortex ribonucleic acid amount
+property_value: http://purl.org/dc/terms/date "2026-12-11T18:25:51Z" xsd:dateTime
+property_value: http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-2346-5201
+
+[Term]
+id: VT:0011395
+name: orbitofrontal cortex molecular composition trait
+def: "Any measurable or observable characteristic related to the proportions of proteins, minerals, nutrients, gases, or other substances in the region of the cerebral cortex covering the basal surface of the frontal lobes; this region normally controls emotion and decision making." [RGD:cur, UBERON:0004167]
+synonym: "orbito-frontal cortex molecular composition trait" EXACT []
+is_a: VT:0004170 ! orbitofrontal cortex morphology trait
+property_value: http://purl.org/dc/terms/date "2026-12-11T18:32:57Z" xsd:dateTime
+property_value: http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-2346-5201
+
+[Term]
+id: VT:0011396
+name: orbitofrontal cortex ribonucleic acid amount
+def: "The proportion, quantity, or volume of ribonucleic acid in the region of the cerebral cortex covering the basal surface of the frontal lobes; this region normally controls emotion and decision making. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds." [CHEBI:33697, RGD:cur, UBERON:0004167]
+synonym: "orbito-frontal cortex ribonucleic acid amount" EXACT []
+synonym: "orbito-frontal cortex RNA amount" EXACT []
+synonym: "orbitofrontal cortex RNA amount" EXACT []
+xref: CMO:0004206
+is_a: VT:0011255 ! cerebral cortex ribonucleic acid amount
+is_a: VT:0011395 ! orbitofrontal cortex molecular composition trait
+property_value: http://purl.org/dc/terms/date "2026-12-11T18:33:51Z" xsd:dateTime
+property_value: http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-2346-5201
+
+[Term]
+id: VT:0011397
+name: prelimbic area ribonucleic acid amount
+def: "The proportion, quantity, or volume of ribonucleic acid in a region in the medial prefrontal cortex that is dorsal to the infralimbic area and is important in expression of conditioned reward and fear behaviour. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds." [CHEBI:33697, RGD:cur, UBERON:8440032]
+synonym: "prelimbic area RNA amount" EXACT []
+synonym: "prelimbic cortex ribonucleic acid amount" EXACT []
+synonym: "prelimbic cortex RNA amount" EXACT []
+xref: CMO:0004207
+is_a: VT:0011269 ! prefrontal cortex ribonucleic acid amount
+property_value: http://purl.org/dc/terms/date "2026-12-11T18:44:29Z" xsd:dateTime
+property_value: http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-2346-5201
+
+[Term]
+id: VT:0011398
+name: habenula molecular composition trait
+def: "Any measurable or observable characteristic related to the proportions of proteins, minerals, nutrients, gases, or other substances in the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone." [MP:0004082, RGD:cur]
+synonym: "habenular nucleus molecular composition trait" NARROW []
+is_a: VT:0004082 ! habenula morphology trait
+property_value: http://purl.org/dc/terms/date "2026-12-11T18:52:18Z" xsd:dateTime
+property_value: http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-2346-5201
+
+[Term]
+id: VT:0011399
+name: habenula ribonucleic acic amount
+def: "The proportion, quantity, or volume of ribonucleic acid in the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds." [CHEBI:33697, MP:0004082, RGD:cur]
+synonym: "habenula RNA amount" EXACT []
+synonym: "habenular nucleus ribonucleic acid amount" NARROW []
+synonym: "habenular nucleus RNA amount" NARROW []
+xref: CMO:0004208
+is_a: VT:0011259 ! forebrain ribonucleic acid amount
+is_a: VT:0011398 ! habenula molecular composition trait
+property_value: http://purl.org/dc/terms/date "2026-12-11T18:54:44Z" xsd:dateTime
 property_value: http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-2346-5201
 
 [Term]
