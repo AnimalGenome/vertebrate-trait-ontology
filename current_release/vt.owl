@@ -12,7 +12,7 @@
      xmlns:terms1="http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/vt.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/vt/releases/2026-11-06/vt.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/vt/releases/2026-12-11/vt.owl"/>
         <dc:description>The Vertebrate Trait Ontology is a controlled vocabulary for the description of traits (measurable or observable characteristics) pertaining to the morphology, physiology, or development of vertebrate organisms.</dc:description>
         <dc:language>English</dc:language>
         <dc:title>The Vertebrate Trait Ontology</dc:title>
@@ -20,7 +20,7 @@
         <oboInOwl:default-namespace>Trait.ontology</oboInOwl:default-namespace>
         <oboInOwl:hasOBOFormatVersion>1.2</oboInOwl:hasOBOFormatVersion>
         <oboInOwl:saved-by>caripark</oboInOwl:saved-by>
-        <owl:versionInfo>2026-11-06</owl:versionInfo>
+        <owl:versionInfo>2026-12-11</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -33613,8 +33613,8 @@ consider: VT:0010151, VT:0010154</owl:annotatedTarget>
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/VT_0004082">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0000840"/>
         <obo:IAO_0000115>Any measurable or observable characteristic related to the shape, structure, color, or pattern of the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone.</obo:IAO_0000115>
+        <oboInOwl:hasNarrowSynonym>habenular nucleus morphology trait</oboInOwl:hasNarrowSynonym>
         <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
-        <oboInOwl:hasRelatedSynonym>habenular nucleus morphology trait</oboInOwl:hasRelatedSynonym>
         <oboInOwl:id>VT:0004082</oboInOwl:id>
         <rdfs:comment>Note that the habenula term originally denoted the stalk of the pineal gland, but now refers to the habenular nucleus, a neighboring group of neurons in the epithalamus</rdfs:comment>
         <rdfs:label>habenula morphology trait</rdfs:label>
@@ -83442,8 +83442,10 @@ in the connective tissue consisting of fat-storing cells and arranged in lobular
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011388"/>
         <obo:IAO_0000115>Any measurable or observable characteristic related to the shape, structure, color, or pattern of the median nerve, a nerve of the arm that originates from the brachial plexus and is formed from parts of the medial and lateral cords of the brachial plexus, and continues down the arm to enter the forearm with the brachial artery.</obo:IAO_0000115>
         <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-06T20:38:17Z</terms:date>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011389</oboInOwl:id>
         <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
-        <rdfs:label xml:lang="en">median nerve morphology trait</rdfs:label>
+        <rdfs:label>median nerve morphology trait</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011389"/>
@@ -83461,8 +83463,10 @@ in the connective tissue consisting of fat-storing cells and arranged in lobular
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011389"/>
         <obo:IAO_0000115>Any measurable or observable characteristic related to the proportions of proteins, minerals, nutrients, gases, or other substances in the median nerve, a nerve of the arm that originates from the brachial plexus and is formed from parts of the medial and lateral cords of the brachial plexus, and continues down the arm to enter the forearm with the brachial artery.</obo:IAO_0000115>
         <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-06T20:48:08Z</terms:date>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011390</oboInOwl:id>
         <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
-        <rdfs:label xml:lang="en">median nerve molecular composition trait</rdfs:label>
+        <rdfs:label>median nerve molecular composition trait</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011390"/>
@@ -83483,8 +83487,10 @@ in the connective tissue consisting of fat-storing cells and arranged in lobular
         <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-06T20:50:31Z</terms:date>
         <oboInOwl:hasDbXref>CMO:0004204</oboInOwl:hasDbXref>
         <oboInOwl:hasExactSynonym>median nerve RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011391</oboInOwl:id>
         <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
-        <rdfs:label xml:lang="en">median nerve ribonucleic acid amount</rdfs:label>
+        <rdfs:label>median nerve ribonucleic acid amount</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011391"/>
@@ -83504,8 +83510,10 @@ in the connective tissue consisting of fat-storing cells and arranged in lobular
         <obo:IAO_0000115>The proportion, quantity, or volume in a nerve (enclosed, cable-like bundle of axons in the peripheral nervous system originating in a nerve root in the central nervous system) of ribonucleic acid (RNA), a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</obo:IAO_0000115>
         <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-06T21:06:22Z</terms:date>
         <oboInOwl:hasExactSynonym>nerve RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011392</oboInOwl:id>
         <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
-        <rdfs:label xml:lang="en">nerve ribonucleic acid amount</rdfs:label>
+        <rdfs:label>nerve ribonucleic acid amount</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011392"/>
@@ -83523,8 +83531,10 @@ in the connective tissue consisting of fat-storing cells and arranged in lobular
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011060"/>
         <obo:IAO_0000115>The proportion, quantity, or volume of ribonucleic acid in an organized aggregation of cells functioning as a secretory or excretory organ. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</obo:IAO_0000115>
         <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-06T21:19:57Z</terms:date>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011393</oboInOwl:id>
         <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
-        <rdfs:label xml:lang="en">gland ribonucleic acid amount</rdfs:label>
+        <rdfs:label>gland ribonucleic acid amount</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011393"/>
@@ -83532,6 +83542,156 @@ in the connective tissue consisting of fat-storing cells and arranged in lobular
         <owl:annotatedTarget>The proportion, quantity, or volume of ribonucleic acid in an organized aggregation of cells functioning as a secretory or excretory organ. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>CHEBI:33697</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ISBN:0-683-40008-8</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/VT_0011394 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/VT_0011394">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011269"/>
+        <obo:IAO_0000115>The proportion, quantity, or volume of ribonucleic acid in the infralimbic area, a region in the medial prefrontal cortex that is ventral to the prelimbic area and is important in suppression of conditioned reward and fear behaviour. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</obo:IAO_0000115>
+        <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-11T18:25:51Z</terms:date>
+        <oboInOwl:hasDbXref>CMO:0004025</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>infralimbic area RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>infralimbic cortex RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>infralimbic cortex ribonucleic acid amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011394</oboInOwl:id>
+        <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
+        <rdfs:label>infralimbic area ribonucleic acid amount</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011394"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The proportion, quantity, or volume of ribonucleic acid in the infralimbic area, a region in the medial prefrontal cortex that is ventral to the prelimbic area and is important in suppression of conditioned reward and fear behaviour. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>CHEBI:33697</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>RGD:cur</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UBERON:8440033</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/VT_0011395 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/VT_0011395">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0004170"/>
+        <obo:IAO_0000115>Any measurable or observable characteristic related to the proportions of proteins, minerals, nutrients, gases, or other substances in the region of the cerebral cortex covering the basal surface of the frontal lobes; this region normally controls emotion and decision making.</obo:IAO_0000115>
+        <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-11T18:32:57Z</terms:date>
+        <oboInOwl:hasExactSynonym>orbito-frontal cortex molecular composition trait</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011395</oboInOwl:id>
+        <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
+        <rdfs:label>orbitofrontal cortex molecular composition trait</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011395"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Any measurable or observable characteristic related to the proportions of proteins, minerals, nutrients, gases, or other substances in the region of the cerebral cortex covering the basal surface of the frontal lobes; this region normally controls emotion and decision making.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>RGD:cur</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UBERON:0004167</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/VT_0011396 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/VT_0011396">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011255"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011395"/>
+        <obo:IAO_0000115>The proportion, quantity, or volume of ribonucleic acid in the region of the cerebral cortex covering the basal surface of the frontal lobes; this region normally controls emotion and decision making. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</obo:IAO_0000115>
+        <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-11T18:33:51Z</terms:date>
+        <oboInOwl:hasDbXref>CMO:0004206</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>orbito-frontal cortex RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>orbito-frontal cortex ribonucleic acid amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>orbitofrontal cortex RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011396</oboInOwl:id>
+        <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
+        <rdfs:label>orbitofrontal cortex ribonucleic acid amount</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011396"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The proportion, quantity, or volume of ribonucleic acid in the region of the cerebral cortex covering the basal surface of the frontal lobes; this region normally controls emotion and decision making. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>CHEBI:33697</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>RGD:cur</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UBERON:0004167</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/VT_0011397 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/VT_0011397">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011269"/>
+        <obo:IAO_0000115>The proportion, quantity, or volume of ribonucleic acid in a region in the medial prefrontal cortex that is dorsal to the infralimbic area and is important in expression of conditioned reward and fear behaviour. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</obo:IAO_0000115>
+        <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-11T18:44:29Z</terms:date>
+        <oboInOwl:hasDbXref>CMO:0004207</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>prelimbic area RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>prelimbic cortex RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>prelimbic cortex ribonucleic acid amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011397</oboInOwl:id>
+        <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
+        <rdfs:label>prelimbic area ribonucleic acid amount</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011397"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The proportion, quantity, or volume of ribonucleic acid in a region in the medial prefrontal cortex that is dorsal to the infralimbic area and is important in expression of conditioned reward and fear behaviour. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>CHEBI:33697</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>RGD:cur</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UBERON:8440032</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/VT_0011398 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/VT_0011398">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0004082"/>
+        <obo:IAO_0000115>Any measurable or observable characteristic related to the proportions of proteins, minerals, nutrients, gases, or other substances in the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone.</obo:IAO_0000115>
+        <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-11T18:52:18Z</terms:date>
+        <oboInOwl:hasNarrowSynonym>habenular nucleus molecular composition trait</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011398</oboInOwl:id>
+        <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
+        <rdfs:label>habenula molecular composition trait</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011398"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Any measurable or observable characteristic related to the proportions of proteins, minerals, nutrients, gases, or other substances in the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>MP:0004082</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>RGD:cur</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/VT_0011399 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/VT_0011399">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011259"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/VT_0011398"/>
+        <obo:IAO_0000115>The proportion, quantity, or volume of ribonucleic acid in the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</obo:IAO_0000115>
+        <terms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-11T18:54:44Z</terms:date>
+        <oboInOwl:hasDbXref>CMO:0004208</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>habenula RNA amount</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasNarrowSynonym>habenular nucleus RNA amount</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>habenular nucleus ribonucleic acid amount</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasOBONamespace>Trait.ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>VT:0011399</oboInOwl:id>
+        <terms1:contributor rdf:resource="https://orcid.org/0000-0002-2346-5201"/>
+        <rdfs:label>habenula ribonucleic acic amount</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/VT_0011399"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The proportion, quantity, or volume of ribonucleic acid in the group of nuclei that makes up the small eminence on the dorsomedial surface of the thalamus, just in front of the dorsal commissure on the lateral edge of the habenular trigone. Ribonucleic acid is a high molecular weight, linear polymer composed of nucleotides containing ribose and linked by phosphodiester bonds.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>CHEBI:33697</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MP:0004082</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>RGD:cur</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
